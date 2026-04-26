@@ -1,0 +1,9 @@
+
+Loaded Model Accuracy: 14.00%
+
+Top Recommended Crops:
+- wheat: 45.5%
+- sugarcane: 25.0%
+- cotton: 11.5%
+- maize: 11.0%
+- rice: 7.0%
